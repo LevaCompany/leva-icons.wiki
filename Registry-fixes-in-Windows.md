@@ -1,6 +1,7 @@
 # Registry fixes in Windows
 ![Registry fixes in Windows](https://timelaps.levabrandsops.dev/image/reg-icons-fix.svg)
 ## Download
+* [Download 7.1](https://iconops.levabrands.dev/reg-7-1)
 * [Download 7.0](https://iconops.levabrands.dev/reg-7-0)
 * [Download 6.0 Fix](https://iconops.levabrands.dev/reg-6-0-fix)
 * [Download 6.0](https://iconops.levabrands.dev/reg-6-0)
