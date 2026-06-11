@@ -1,2 +1,2 @@
-# Error in-boxing 1TB pack
-All fixes: download 100GB pack
+# Error unpacking 1TB pack
+Problem solve: download 100GB pack
