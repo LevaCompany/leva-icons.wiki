@@ -1,5 +1,5 @@
 # Registry fixes in Windows
-![Registry fixes in Windows](https://timelaps.levabrandsops.dev/image/reg-icons-fix.svg)
+![Registry fixes in Windows](https://levabrandsops.dev/timelaps/image/reg-icons-fix.svg)
 ## Download
 * [Download Fix](https://levabrands.dev/iconops/reg-fix)
 ## Other
